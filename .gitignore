@@ -1,0 +1,9 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# User save backups (do not commit personal save files)
+backups/
+*.bak
+*.tmp
